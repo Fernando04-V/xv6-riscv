@@ -160,6 +160,7 @@ UPROGS=\
         $U/_schedtest\
         $U/_pexec\
         $U/_agingtest\
+        $U/_fstest\
 
 fs.img: mkfs/mkfs README $(UPROGS)
 	mkfs/mkfs fs.img README $(UPROGS)
