@@ -107,7 +107,7 @@ extern uint64 sys_wait2(void);
 extern uint64 sys_getprocs(void);
 extern uint64 sys_getpriority(void);
 extern uint64 sys_setpriority(void);
-
+extern uint64 sys_rename(void);
 
 
 // An array mapping syscall numbers from syscall.h
