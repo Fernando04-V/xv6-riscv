@@ -140,6 +140,7 @@ static uint64 (*syscalls[])(void) = {
   [SYS_getprocs]   = sys_getprocs,
   [SYS_getpriority] = sys_getpriority,
   [SYS_setpriority] = sys_setpriority,
+  [SYS_rename]   = sys_rename,
 
   // clang-format on
 };

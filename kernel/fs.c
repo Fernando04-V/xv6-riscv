@@ -26,6 +26,10 @@
 // only one device
 struct superblock sb;
 
+
+//PA% Addition
+struct sleeplock renamelock;
+
 // Read the super block.
 static void
 readsb(int dev, struct superblock *sb)
@@ -41,6 +45,8 @@ readsb(int dev, struct superblock *sb)
 void
 fsinit(int dev)
 {
+  //PA5 Addition
+  initsleeplock(&renamelock, "rename");
   readsb(dev, &sb);
   if (sb.magic != FSMAGIC)
     panic("invalid file system");
